@@ -14,7 +14,7 @@ export default function Footer() {
             </h3>
             <p className="text-brand-darkGray/80 mb-4 leading-relaxed">
               Especialistas em tapetes personalizados de qualidade superior. 
-              Atendimento em todo o Ceará com durabilidade de 3-4 anos e 
+              Atendimento em todo o Ceará com durabilidade de 2-3 anos e 
               excelente custo-benefício.
             </p>
             <div className="space-y-2 text-sm text-brand-darkGray/70">
@@ -80,7 +80,7 @@ export default function Footer() {
             <ul className="space-y-2 text-sm">
               <li>
                 <a
-                  href="https://wa.me/5585999800850"
+                  href="https://wa.me/5585999800850?text=Olá%2C%20vim%20pelo%20site!%20Gostaria%20de%20mais%20informações"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-brand-darkGray/80 hover:text-brand-red transition-colors duration-200 flex items-center"

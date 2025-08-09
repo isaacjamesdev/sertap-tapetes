@@ -3,7 +3,7 @@
 export default function WhatsAppFloatingButton() {
   const handleClick = () => {
     // Analytics tracking could be added here
-    window.open("https://wa.me/5585999800850", "_blank", "noopener,noreferrer");
+    window.open("https://wa.me/5585999800850?text=Olá%2C%20vim%20pelo%20site!%20Gostaria%20de%20mais%20informações", "_blank", "noopener,noreferrer");
   };
 
   return (

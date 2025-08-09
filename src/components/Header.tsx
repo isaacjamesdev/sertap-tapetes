@@ -47,7 +47,7 @@ export default function Header() {
           {/* CTA Button */}
           <div className="hidden md:block">
             <Link
-              href="https://wa.me/5585999800850"
+              href="https://wa.me/5585999800850?text=Olá%2C%20vim%20pelo%20site!%20Gostaria%20de%20mais%20informações"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-brand-red text-brand-white px-6 py-2 rounded-lg hover:bg-green-300 transition-colors duration-200 font-medium"
@@ -102,7 +102,7 @@ export default function Header() {
                 </Link>
               ))}
               <Link
-                href="https://wa.me/5585999800850"
+                href="https://wa.me/5585999800850?text=Olá%2C%20vim%20pelo%20site!%20Gostaria%20de%20mais%20informações"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-brand-red text-brand-white px-6 py-2 rounded-lg hover:bg-red-700 transition-colors duration-200 font-medium text-center"

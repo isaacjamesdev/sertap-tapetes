@@ -24,14 +24,14 @@ export default function Hero() {
 
             <p className="text-lg md:text-xl lg:text-2xl mb-8 text-brand-darkGray/90 max-w-2xl mx-auto lg:mx-0">
               Qualidade superior com durabilidade de{" "}
-              <span className="text-brand-red font-semibold">3-4 anos</span> e custo-benefício 
+              <span className="text-brand-red font-semibold">2-3 anos</span> e custo-benefício 
               excepcional de apenas{" "}
               <span className="text-brand-red font-semibold">~R$0,20/dia</span>
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center">
               <Link
-                href="https://wa.me/5585999800850"
+                href="https://wa.me/5585999800850?text=Olá%2C%20vim%20pelo%20site!%20Gostaria%20de%20mais%20informações"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-brand-red text-brand-white px-8 py-4 rounded-lg hover:bg-red-700 transition-all duration-200 font-semibold text-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 w-full sm:w-auto text-center"

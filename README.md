@@ -42,13 +42,13 @@ sertap/
 │   │   ├── Footer.tsx          # Rodapé
 │   │   └── WhatsAppFloatingButton.tsx # Botão flutuante WhatsApp
 │   ├── data/
-│   │   └── jobs.ts             # Array de imagens da galeria
+│   │   └── trabalhos.ts             # Array de imagens da galeria
 │   └── lib/
 │       └── seo.ts              # Configurações SEO
 ├── public/
 │   └── assets/
 │       ├── logo.jpeg           # Logo da empresa
-│       └── jobs/               # Imagens dos trabalhos (34 arquivos)
+│       └── trabalhos/               # Imagens dos trabalhos (34 arquivos)
 └── tailwind.config.ts          # Configuração Tailwind
 ```
 
@@ -89,12 +89,12 @@ brand: {
 ### Adicionar/Remover Imagens da Galeria
 
 1. **Adicionar imagens**:
-   - Coloque as novas imagens em `public/assets/jobs/`
-   - Adicione os nomes dos arquivos em `src/data/jobs.ts`
+   - Coloque as novas imagens em `public/assets/trabalhos/`
+   - Adicione os nomes dos arquivos em `src/data/trabalhos.ts`
 
 2. **Remover imagens**:
-   - Delete os arquivos de `public/assets/jobs/`
-   - Remova os nomes dos arquivos de `src/data/jobs.ts`
+   - Delete os arquivos de `public/assets/trabalhos/`
+   - Remova os nomes dos arquivos de `src/data/trabalhos.ts`
 
 ### Atualizar Conteúdo
 

@@ -68,7 +68,7 @@ export default function Products() {
             Todos os nossos produtos são desenvolvidos sob medida para atender suas necessidades específicas
           </p>
           <a
-            href="https://wa.me/5585999800850"
+            href="https://wa.me/5585999800850?text=Olá%2C%20vim%20pelo%20site!%20Gostaria%20de%20mais%20informações"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center bg-brand-red text-brand-white px-8 py-3 rounded-lg hover:bg-red-700 transition-colors duration-200 font-semibold shadow-sm"

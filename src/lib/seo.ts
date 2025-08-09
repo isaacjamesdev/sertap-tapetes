@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Sertap – Tapetes Personalizados | Tapetes para fachada, grama sintética, piso tátil",
-  description: "Tapetes personalizados de qualidade em Fortaleza. Durabilidade de 3-4 anos, custo-benefício de ~R$0,20/dia. Atendimento em todo o Ceará. Tapetes para fachada, grama sintética, wind banner, piso tátil e soluções sob medida.",
+  description: "Tapetes personalizados de qualidade em Fortaleza. Durabilidade de 2-3 anos, custo-benefício de ~R$0,20/dia. Atendimento em todo o Ceará. Tapetes para fachada, grama sintética, wind banner, piso tátil e soluções sob medida.",
   keywords: [
     "tapetes personalizados Fortaleza",
     "tapete para fachada de loja Fortaleza", 
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Sertap – Tapetes Personalizados",
-    description: "Tapetes personalizados de qualidade em Fortaleza. Durabilidade de 3-4 anos, custo-benefício de ~R$0,20/dia. Atendimento em todo o Ceará.",
+    description: "Tapetes personalizados de qualidade em Fortaleza. Durabilidade de 2-3 anos, custo-benefício de ~R$0,20/dia. Atendimento em todo o Ceará.",
     url: "https://sertap.com.br",
     siteName: "Sertap",
     images: [
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Sertap – Tapetes Personalizados",
-    description: "Tapetes personalizados de qualidade em Fortaleza. Durabilidade de 3-4 anos, custo-benefício de ~R$0,20/dia.",
+    description: "Tapetes personalizados de qualidade em Fortaleza. Durabilidade de 2-3 anos, custo-benefício de ~R$0,20/dia.",
     images: ["/assets/logo.jpeg"],
   },
   robots: {
@@ -64,7 +64,7 @@ export const jsonLd = {
   "@type": "LocalBusiness",
   "name": "Sertap",
   "alternateName": "Tapetes Personalizados",
-  "description": "Tapetes personalizados de qualidade em Fortaleza. Durabilidade de 3-4 anos, custo-benefício de ~R$0,20/dia. Atendimento em todo o Ceará.",
+  "description": "Tapetes personalizados de qualidade em Fortaleza. Durabilidade de 2-3 anos, custo-benefício de ~R$0,20/dia. Atendimento em todo o Ceará.",
   "url": "https://sertap.com.br",
   "telephone": "+5585999800850",
   "address": {

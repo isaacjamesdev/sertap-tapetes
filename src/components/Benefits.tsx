@@ -6,7 +6,7 @@ export default function Benefits() {
       icon: "⭐",
     },
     {
-      title: "Durabilidade 3-4 Anos",
+      title: "Durabilidade 2-3 Anos",
       description: "Produtos resistentes que mantêm a qualidade por anos, mesmo com uso intenso",
       icon: "🛡️",
     },

@@ -10,13 +10,13 @@ export default function InstagramSection() {
     },
     {
       id: 2,
-      image: "/assets/jobs/2.JPG", 
+      image: "/assets/trabalhos/2.JPG", 
       likes: "856",
       comments: "45",
     },
     {
       id: 3,
-      image: "/assets/jobs/3.JPG",
+      image: "/assets/trabalhos/3.JPG",
       likes: "2.1k", 
       comments: "156",
     },

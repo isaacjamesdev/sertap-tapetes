@@ -11,8 +11,8 @@ export function getImagePath(baseName: string): string {
 export function getImagePaths(baseName: string): string[] {
   const nameWithoutExt = baseName.replace(/\.(jpg|jpeg|JPG|JPEG)$/i, '');
   return [
-    `/assets/jobs/${nameWithoutExt}.JPG`,
-    `/assets/jobs/${nameWithoutExt}.jpeg`,
+    `/assets/trabalhos/${nameWithoutExt}.JPG`,
+    `/assets/trabalhos/${nameWithoutExt}.jpeg`,
   ];
 }
 

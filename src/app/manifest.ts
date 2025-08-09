@@ -1,10 +1,12 @@
 import { MetadataRoute } from 'next'
 
+export const dynamic = 'force-static'
+
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: 'Sertap - Tapetes Personalizados',
     short_name: 'Sertap',
-    description: 'Tapetes personalizados de qualidade em Fortaleza. Durabilidade de 3-4 anos, custo-benefício de ~R$0,20/dia.',
+    description: 'Tapetes personalizados de qualidade em Fortaleza. Durabilidade de 2-3 anos, custo-benefício de ~R$0,20/dia.',
     start_url: '/',
     display: 'standalone',
     background_color: '#0a0a0a',
